@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" role="img" aria-labelledby="title desc">
+  <title id="title">Leevera300 badge case</title>
+  <desc id="desc">A gym badge case. Earned: Java, Spring, PostgreSQL, JavaScript, React and Git. In training: Next.js. One slot is reserved for the next challenge.</desc>
+  <defs>
+    <linearGradient id="gJava" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB25B"/><stop offset="1" stop-color="#D2600A"/></linearGradient>
+    <linearGradient id="gSpring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9BD86A"/><stop offset="1" stop-color="#4E8F24"/></linearGradient>
+    <linearGradient id="gPg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6FA3D6"/><stop offset="1" stop-color="#2A5A86"/></linearGradient>
+    <linearGradient id="gJs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF27A"/><stop offset="1" stop-color="#E1C400"/></linearGradient>
+    <linearGradient id="gReact" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3A3F4B"/><stop offset="1" stop-color="#17191F"/></linearGradient>
+    <linearGradient id="gGit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A6B"/><stop offset="1" stop-color="#C73A1C"/></linearGradient>
+    <linearGradient id="felt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B1F27"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .name { font-size: 13px; font-weight: 700; fill: #E6EDF3; }
+      .sub { font-size: 10.5px; fill: #8B949E; }
+    </style>
+    <path id="spark" d="M0 -7 L1.8 -1.8 L7 0 L1.8 1.8 L0 7 L-1.8 1.8 L-7 0 L-1.8 -1.8 Z" fill="#FFFFFF"/>
+  </defs>
+
+  <!-- case -->
+  <rect x="1" y="1" width="878" height="248" rx="16" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="28" y="34" class="mono" font-size="12" font-weight="700" letter-spacing="3" fill="#8B949E">BADGE CASE · LEEVERA300</text>
+  <text x="852" y="34" class="mono" font-size="12" font-weight="700" letter-spacing="1" text-anchor="end" fill="#E3B23C">6 / 8 EARNED</text>
+  <rect x="16" y="48" width="848" height="186" rx="10" fill="url(#felt)" stroke="#21262D" stroke-width="1.5"/>
+
+  <!-- 1 Java: brew badge -->
+  <g transform="translate(69 116)">
+    <ellipse cx="0" cy="44" rx="26" ry="4" fill="#000000" opacity="0.4"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="0s" repeatCount="indefinite"/>
+      <polygon points="29.6,12.3 12.3,29.6 -12.3,29.6 -29.6,12.3 -29.6,-12.3 -12.3,-29.6 12.3,-29.6 29.6,-12.3" fill="url(#gJava)" stroke="#7A3A00" stroke-width="3"/>
+      <polygon points="19.5,8.1 8.1,19.5 -8.1,19.5 -19.5,8.1 -19.5,-8.1 -8.1,-19.5 8.1,-19.5 19.5,-8.1" fill="#FFE2BC"/>
+      <rect x="-9" y="-3" width="14" height="12" rx="2.5" fill="#7A3A00"/>
+      <circle cx="6" cy="2" r="3.5" fill="none" stroke="#7A3A00" stroke-width="2"/>
+      <path d="M-5 -6 q3 -3 0 -7 M1 -6 q3 -3 0 -7" stroke="#7A3A00" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="-12" cy="-16" rx="9" ry="4" fill="#FFFFFF" opacity="0.3" transform="rotate(-35 -12 -16)"/>
+      <use href="#spark" x="24" y="-26" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0s" repeatCount="indefinite"/></use>
+    </g>
+    <text y="72" text-anchor="middle" class="name">Java</text>
+    <text y="88" text-anchor="middle" class="sub">Brew Badge</text>
+  </g>
+
+  <!-- 2 Spring: leaf badge -->
+  <g transform="translate(173 116)">
+    <ellipse cx="0" cy="44" rx="26" ry="4" fill="#000000" opacity="0.4"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="0.4s" repeatCount="indefinite"/>
+      <circle r="31" fill="url(#gSpring)" stroke="#2D5A12" stroke-width="3"/>
+      <circle r="21" fill="#E2F4D0"/>
+      <g transform="rotate(35)">
+        <path d="M0 -15 C12 -8 12 8 0 15 C-12 8 -12 -8 0 -15 Z" fill="#4E8F24"/>
+        <path d="M0 -11 L0 12" stroke="#E2F4D0" stroke-width="1.6"/>
+      </g>
+      <ellipse cx="-12" cy="-16" rx="9" ry="4" fill="#FFFFFF" opacity="0.3" transform="rotate(-35 -12 -16)"/>
+      <use href="#spark" x="24" y="-26" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></use>
+    </g>
+    <text y="72" text-anchor="middle" class="name">Spring</text>
+    <text y="88" text-anchor="middle" class="sub">Leaf Badge</text>
+  </g>
+
+  <!-- 3 PostgreSQL: depth badge -->
+  <g transform="translate(277 116)">
+    <ellipse cx="0" cy="44" rx="26" ry="4" fill="#000000" opacity="0.4"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="0.8s" repeatCount="indefinite"/>
+      <rect x="-22" y="-22" width="44" height="44" rx="6" fill="url(#gPg)" stroke="#1B3A5C" stroke-width="3" transform="rotate(45)"/>
+      <rect x="-14" y="-14" width="28" height="28" rx="4" fill="#D6E6F5" transform="rotate(45)"/>
+      <path d="M-9 -7 v14 a9 3.5 0 0 0 18 0 v-14" fill="#336791"/>
+      <ellipse cx="0" cy="-7" rx="9" ry="3.5" fill="#4F86BA"/>
+      <path d="M-9 0 a9 3.5 0 0 0 18 0" fill="none" stroke="#D6E6F5" stroke-width="1.4"/>
+      <ellipse cx="-11" cy="-15" rx="8" ry="3.5" fill="#FFFFFF" opacity="0.3" transform="rotate(-35 -11 -15)"/>
+      <use href="#spark" x="24" y="-26" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></use>
+    </g>
+    <text y="72" text-anchor="middle" class="name">PostgreSQL</text>
+    <text y="88" text-anchor="middle" class="sub">Depth Badge</text>
+  </g>
+
+  <!-- 4 JavaScript: spark badge -->
+  <g transform="translate(381 116)">
+    <ellipse cx="0" cy="44" rx="26" ry="4" fill="#000000" opacity="0.4"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="1.2s" repeatCount="indefinite"/>
+      <rect x="-27" y="-27" width="54" height="54" rx="11" fill="url(#gJs)" stroke="#7A6A00" stroke-width="3"/>
+      <rect x="-18" y="-18" width="36" height="36" rx="6" fill="#FFF9C9"/>
+      <polygon points="4,-14 -9,2 -1,2 -5,15 9,-3 1,-3" fill="#3A3200"/>
+      <ellipse cx="-12" cy="-16" rx="9" ry="4" fill="#FFFFFF" opacity="0.4" transform="rotate(-35 -12 -16)"/>
+      <use href="#spark" x="24" y="-26" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></use>
+    </g>
+    <text y="72" text-anchor="middle" class="name">JavaScript</text>
+    <text y="88" text-anchor="middle" class="sub">Spark Badge</text>
+  </g>
+
+  <!-- 5 React: orbit badge -->
+  <g transform="translate(485 116)">
+    <ellipse cx="0" cy="44" rx="26" ry="4" fill="#000000" opacity="0.4"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="1.6s" repeatCount="indefinite"/>
+      <polygon points="0,-33 28.6,-16.5 28.6,16.5 0,33 -28.6,16.5 -28.6,-16.5" fill="url(#gReact)" stroke="#61DAFB" stroke-width="3"/>
+      <g fill="none" stroke="#61DAFB" stroke-width="2">
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="14s" repeatCount="indefinite"/>
+        <ellipse rx="18" ry="7"/>
+        <ellipse rx="18" ry="7" transform="rotate(60)"/>
+        <ellipse rx="18" ry="7" transform="rotate(120)"/>
+      </g>
+      <circle r="3.5" fill="#61DAFB"/>
+      <ellipse cx="-12" cy="-17" rx="8" ry="3.5" fill="#FFFFFF" opacity="0.18" transform="rotate(-35 -12 -17)"/>
+      <use href="#spark" x="24" y="-26" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></use>
+    </g>
+    <text y="72" text-anchor="middle" class="name">React</text>
+    <text y="88" text-anchor="middle" class="sub">Orbit Badge</text>
+  </g>
+
+  <!-- 6 Git: branch badge -->
+  <g transform="translate(589 116)">
+    <ellipse cx="0" cy="44" rx="26" ry="4" fill="#000000" opacity="0.4"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="2s" repeatCount="indefinite"/>
+      <circle r="31" fill="url(#gGit)" stroke="#7A2210" stroke-width="3"/>
+      <circle r="21" fill="#FFE1D8"/>
+      <g stroke="#7A2210" stroke-width="3" fill="none" stroke-linecap="round">
+        <path d="M-7 -11 V11"/>
+        <path d="M-7 3 C-7 -3 8 -1 8 -9"/>
+      </g>
+      <g fill="#F05032" stroke="#7A2210" stroke-width="2">
+        <circle cx="-7" cy="-11" r="4"/>
+        <circle cx="-7" cy="11" r="4"/>
+        <circle cx="8" cy="-11" r="4"/>
+      </g>
+      <ellipse cx="-12" cy="-16" rx="9" ry="4" fill="#FFFFFF" opacity="0.3" transform="rotate(-35 -12 -16)"/>
+      <use href="#spark" x="24" y="-26" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="2s" repeatCount="indefinite"/></use>
+    </g>
+    <text y="72" text-anchor="middle" class="name">Git</text>
+    <text y="88" text-anchor="middle" class="sub">Branch Badge</text>
+  </g>
+
+  <!-- 7 Next.js: in training -->
+  <g transform="translate(693 116)">
+    <circle r="36" fill="none" stroke="#21262D" stroke-width="4"/>
+    <circle r="36" fill="none" stroke="#E3B23C" stroke-width="4" stroke-linecap="round" stroke-dasharray="135.7 226.2" transform="rotate(-90)">
+      <animate attributeName="stroke-dasharray" values="0 226.2;135.7 226.2;135.7 226.2" keyTimes="0;0.4;1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="29" fill="#0D1117" stroke="#30363D" stroke-width="2" stroke-dasharray="5 4"/>
+    <text y="9" text-anchor="middle" font-size="26" font-weight="700" fill="#484F58">N</text>
+    <text y="72" text-anchor="middle" class="name" fill-opacity="0.85">Next.js</text>
+    <text y="88" text-anchor="middle" class="sub" style="fill:#E3B23C">In training · 60%</text>
+  </g>
+
+  <!-- 8 next challenge -->
+  <g transform="translate(797 116)">
+    <circle r="31" fill="#0D1117" stroke="#30363D" stroke-width="2" stroke-dasharray="5 4"/>
+    <text y="9" text-anchor="middle" font-size="24" font-weight="700" fill="#484F58">?
+      <animate attributeName="fill-opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </text>
+    <text y="72" text-anchor="middle" class="name" style="fill:#8B949E">???</text>
+    <text y="88" text-anchor="middle" class="sub">Next challenge</text>
+  </g>
+</svg>
